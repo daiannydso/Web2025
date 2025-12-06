@@ -1,0 +1,44 @@
+a:hover {
+  cursor: pointer;
+}
+
+.page-link {
+  --bs-pagination-hover-color: #0b0f86fa;
+}
+
+.pagination {
+  --bs-pagination-active-bg: #0b0f86fa;
+  --bs-pagination-active-border-color: #0b0f86fa;
+  --bs-pagination-focus-box-shadow: "none";
+  --bs-pagination-focus-bg: #fff;
+  --bs-pagination-focus-color: #0b0f86fa;
+}
+
+a.page-link {
+  color: #0b0f86fa;
+}
+
+.navlink-turma {
+  text-decoration: none;
+  color: #0b0f86fa;
+  border-radius: 5px;
+  padding: 5px 70px;
+  display: inline-block;
+}
+
+.navlink-turma.active {
+  color: white;
+  background-color: #0b0f86fa;
+}
+
+.btn-outline-info {
+  --bs-btn-hover-bg: none;
+  --bs-btn-hover-color: #0dcaf0;
+  --bs-btn-active-color: white;
+}
+
+.btn-info {
+  color: white;
+  --bs-btn-hover-color: white;
+  --bs-btn-active-color: white;
+}
